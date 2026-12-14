@@ -1,0 +1,7 @@
+Source of sigma,Scale,sigma,tau=0.929*sigma,g,tau/g
+"Compound-invariance residuals, IQR-based",Log ratio,0.20441852258933232,0.18985785027541632,0.031,6.124446783077946
+"Compound-invariance residuals, standard deviation",Log ratio,0.3066829658911368,0.28483802682183473,0.031,9.188323445865636
+"Same, excluding the stage with constrained input (IQR-based)",Log ratio,0.22864140202457156,0.21235534100571626,0.031,6.850172290506976
+"Same, excluding the stage with constrained input (standard deviation)",Log ratio,0.32950297735391476,0.3060325754601071,0.031,9.872018563229261
+"Certainty-equivalent interval likelihood, no load",Range ratio,0.1661,0.1542687449810986,0.0152,10.149259538230172
+"Same, excluding the random-response component",Range ratio,0.1318283884595623,0.12243829043068885,0.0152,8.05515068622953

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+*.egg
+.env
+.env.local
+venv/
+.venv/
+.vercel/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Local analysis/test outputs
+analysis_outputs/
+smoke_outputs/
+README.local-experiment.md
+
+# OS
+.DS_Store
+Thumbs.db
+.vercel
+.env*

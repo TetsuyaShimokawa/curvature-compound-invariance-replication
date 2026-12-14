@@ -1,0 +1,8 @@
+# Python 3.10 or later.
+# Versions are not pinned: no result here is sensitive to them, and every
+# random seed is fixed inside the scripts.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+statsmodels>=0.14
+matplotlib>=3.7

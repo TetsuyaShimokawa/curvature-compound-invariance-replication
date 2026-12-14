@@ -1,0 +1,3 @@
+Model,gamma no load,gamma time limit,"Difference, levels","Difference, logs",sigma_c no load
+No uniform component (Section 4.4),0.7103,0.4757,-0.23460000000000003,-0.4009000125655286,0.1661
+Uniform component included (Section 4.5),0.7909362482526906,0.6189240872238512,-0.17201216102883943,-0.24523474072643123,0.1318283884595623

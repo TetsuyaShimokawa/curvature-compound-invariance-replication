@@ -1,0 +1,83 @@
+tasks 900  people 75
+baseline nll 2383.3663 (nit 31)   mixture nll 2311.3598 (nit 62)
+LR (3 df) 144.013  p=0
+
+point estimates
+  rho            1.1521
+  gamma_NL       0.7909
+  delta_NL       1.0682
+  sigma_NL       0.1318
+  pi_NL          0.0789
+  gamma_TP       0.6189
+  delta_TP       1.0040
+  sigma_TP       0.1550
+  pi_TP          0.2042
+  gamma_NM       0.9917
+  delta_NM       1.0250
+  sigma_NM       0.0563
+  pi_NM          0.4479
+  dlog_gamma     -0.2452
+  dgamma         -0.1720
+  dpi            0.1253
+  nll            2311.3598
+  boot 50/2000  (172 s)
+  boot 100/2000  (325 s)
+  boot 150/2000  (487 s)
+  boot 200/2000  (649 s)
+  boot 250/2000  (810 s)
+  boot 300/2000  (968 s)
+  boot 350/2000  (1128 s)
+  boot 400/2000  (1279 s)
+  boot 450/2000  (1440 s)
+  boot 500/2000  (1598 s)
+  boot 550/2000  (1751 s)
+  boot 600/2000  (1910 s)
+  boot 650/2000  (2064 s)
+  boot 700/2000  (2222 s)
+  boot 750/2000  (2377 s)
+  boot 800/2000  (2527 s)
+  boot 850/2000  (2695 s)
+  boot 900/2000  (2852 s)
+  boot 950/2000  (3002 s)
+  boot 1000/2000  (3154 s)
+  boot 1050/2000  (3309 s)
+  boot 1100/2000  (3460 s)
+  boot 1150/2000  (3612 s)
+  boot 1200/2000  (3768 s)
+  boot 1250/2000  (3925 s)
+  boot 1300/2000  (4075 s)
+  boot 1350/2000  (4227 s)
+  boot 1400/2000  (4382 s)
+  boot 1450/2000  (4533 s)
+  boot 1500/2000  (4688 s)
+  boot 1550/2000  (4842 s)
+  boot 1600/2000  (4992 s)
+  boot 1650/2000  (5147 s)
+  boot 1700/2000  (5300 s)
+  boot 1750/2000  (5457 s)
+  boot 1800/2000  (5608 s)
+  boot 1850/2000  (5766 s)
+  boot 1900/2000  (5917 s)
+  boot 1950/2000  (6073 s)
+  boot 2000/2000  (6231 s)
+
+=== mixture model, 2000 participant bootstrap resamples ===
+  rho              1.1521  sd  0.1649  [  0.9262,   1.5693]
+  gamma_NL         0.7909  sd  0.0518  [  0.6964,   0.9010]
+  delta_NL         1.0682  sd  0.1569  [  0.8578,   1.4613]
+  sigma_NL         0.1318  sd  0.0135  [  0.1037,   0.1565]
+  pi_NL            0.0789  sd  0.0407  [  0.0136,   0.1715]
+  gamma_TP         0.6189  sd  0.0687  [  0.4930,   0.7639]
+  delta_TP         1.0040  sd  0.1548  [  0.7850,   1.3900]
+  sigma_TP         0.1550  sd  0.0180  [  0.1190,   0.1884]
+  pi_TP            0.2042  sd  0.0674  [  0.0922,   0.3585]
+  gamma_NM         0.9917  sd  0.1767  [  0.4711,   1.1501]
+  delta_NM         1.0250  sd  0.1699  [  0.8234,   1.4837]
+  sigma_NM         0.0563  sd  0.0448  [  0.0020,   0.1735]
+  pi_NM            0.4479  sd  0.1510  [  0.0001,   0.6225]
+  dlog_gamma      -0.2452  sd  0.1164  [ -0.4818,  -0.0226]
+  dgamma          -0.1720  sd  0.0773  [ -0.3161,  -0.0158]
+  dpi              0.1253  sd  0.0678  [  0.0045,   0.2736]
+
+wrote mixture_full_summary.csv and mixture_full_draws.csv
+total 6231 s

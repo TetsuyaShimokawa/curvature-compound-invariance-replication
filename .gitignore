@@ -1,0 +1,9 @@
+# Participant-level data: distributed through the restricted-access Zenodo record only
+source/results/20260715/*.csv
+output/ci_frame.csv
+output/figure_s8_timeout_overruns.csv
+code/ci_example_chains.csv
+
+__pycache__/
+*.pyc
+.env

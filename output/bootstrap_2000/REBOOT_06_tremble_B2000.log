@@ -1,0 +1,21 @@
+tasks 900  people 75
+[base    ] nll=2383.3663 nit=31 | gamma 0.7103/0.4757/0.5775  dlog=-0.4008 | sigma 0.1661/0.2028/0.1888 | pi 0.0000/0.0000/0.0000
+[tremble ] nll=2311.3598 nit=62 | gamma 0.7909/0.6189/0.9917  dlog=-0.2452 | sigma 0.1318/0.1550/0.0563 | pi 0.0789/0.2042/0.4479
+
+LR (3 df): 144.013  p=0
+load effect  baseline -0.4008  ->  tremble -0.2452   (retained 61%)
+
+=== tremble model, participant bootstrap (2000 ok) ===
+  dlog    point -0.2452  95% CI [-0.4818, -0.0226]  boot p=0.0385
+  dgamma  point -0.1720  95% CI [-0.3161, -0.0158]  boot p=0.0290
+  g_ncp   point +0.7909  95% CI [+0.6964, +0.9010]  boot p=0.0005
+  g_tp    point +0.6189  95% CI [+0.4930, +0.7639]  boot p=0.0005
+  pi_ncp  point +0.0789  95% CI [+0.0136, +0.1715]  boot p=0.0520
+  pi_tp   point +0.2042  95% CI [+0.0922, +0.3585]  boot p=0.0070
+  pi_nmp  point +0.4479  95% CI [+0.0001, +0.6225]  boot p=0.0005
+  s_ncp   point +0.1318  95% CI [+0.1037, +0.1565]  boot p=0.0005
+  s_tp    point +0.1550  95% CI [+0.1190, +0.1884]  boot p=0.0005
+
+  pi_tp - pi_ncp: point +0.1253  95% CI [+0.0045, +0.2736]
+
+total 6281 s
