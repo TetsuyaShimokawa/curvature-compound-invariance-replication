@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this package, please cite it as below."
 title: "Replication package for: Is Curvature a Property of the Person? Compound Invariance and Cognitive Load in the Same Sample"
 type: dataset
-version: "1.1"
+version: "1.1.1"
+doi: 10.5281/zenodo.25229201
 date-released: "2026-12-15"
 authors:
   - family-names: Shimokawa

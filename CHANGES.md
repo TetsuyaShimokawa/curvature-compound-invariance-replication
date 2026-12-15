@@ -1,5 +1,10 @@
 # Changes to the replication package
 
+## Version 1.1.1 (15 December 2026)
+
+The DOI of the Zenodo record that holds the complete package, <https://doi.org/10.5281/zenodo.25229201>,
+was entered in `README.md` and `CITATION.cff`. Nothing else changed.
+
 ## Version 1.1 (15 December 2026)
 
 One script was added. The data, the experimental application and the existing

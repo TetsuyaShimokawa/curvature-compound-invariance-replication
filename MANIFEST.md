@@ -85,11 +85,11 @@ The digest given for `experiment/app/` is the SHA-256 of the sorted list of `pat
 | File | Size | SHA-256 (first 12) |
 |---|---:|---|
 | `DATA_DICTIONARY.md` | 6 KB | `efc33c5a57ad` |
-| `README.md` | 13 KB | `f036a0207701` |
-| `CHANGES.md` | 7 KB | `2e3d0c76b8eb` |
+| `README.md` | 13 KB | `ccabbd561843` |
+| `CHANGES.md` | 7 KB | `a9cd8d3a3150` |
 | `LICENSE` | 1 KB | `491291ff5deb` |
 | `LICENSE-DATA.md` | 1 KB | `6e5016ea250a` |
-| `CITATION.cff` | 1 KB | `6d871edd2052` |
+| `CITATION.cff` | 1 KB | `b06df769feff` |
 | `requirements.txt` | 0 KB | `265bfeff34ec` |
 | `run_all.py` | 4 KB | `235a47bcca36` |
 

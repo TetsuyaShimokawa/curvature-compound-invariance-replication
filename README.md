@@ -17,7 +17,7 @@ The package has two parts.
 - **Code, experiment materials and aggregate results** are public in the GitHub
   repository <https://github.com/TetsuyaShimokawa/curvature-compound-invariance-replication>.
 - **Participant-level data** are deposited on Zenodo with restricted access
-  ([ZENODO DOI TO BE INSERTED]). The Zenodo record holds the complete package,
+  (<https://doi.org/10.5281/zenodo.25229201>). The Zenodo record holds the complete package,
   including the files listed below. Editors and reviewers receive an access link
   with the submission. Other researchers can request access through the Zenodo
   record or from the corresponding author.
