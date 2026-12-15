@@ -76,7 +76,7 @@ or run individual scripts in the order given below. Results are written to
 ```
 replication_package/
 ├── README.md              this file
-├── CHANGES.md             scripts added in the current version
+├── CHANGES.md             what changed in each version
 ├── DATA_DICTIONARY.md     every column of the data files
 ├── LICENSE                MIT license for the code
 ├── LICENSE-DATA.md        CC BY 4.0 for the data and the documentation
@@ -212,6 +212,7 @@ because the paper reports its distribution.
 | `29_figures_1_and_4.py` | Figure 1 (task structure) and Figure 4 (weighting curves) | seconds |
 | `30_figure_2.py` | Figure 2 (final responses in the compound invariance task) | seconds |
 | `31_figure_s8_overrun.py` | the Online Appendix figure of timeout overruns | seconds |
+| `32_dependence_and_deadline.py` | Section 4.2: the correlation between stages and the tolerance when the observed dependence is used; Section 4.4: the deadline effect without a model | seconds |
 
 Everything runs in about two hours. `run_all.py` does it in this order and skips
 nothing.
@@ -249,16 +250,20 @@ count is inspected for every reported fit. These settings are in
 
 ## Numbers you can check first
 
-Running `00_paths.py`, `01_build_frame.py` and `03_calibration.py` takes under a
-minute and reproduces the central quantities:
+Running `00_paths.py`, `01_build_frame.py`, `03_calibration.py` and
+`32_dependence_and_deadline.py` takes under a minute and reproduces the central
+quantities:
 
 | Quantity | Value |
 |---|---|
 | Participants / CE tasks / CI trials | 75 / 900 / 375 |
 | Rate of the response the axiom predicts | .256 |
 | Dispersion of a single elicitation, IQR and SD | 0.204 and 0.307 |
-| Required tolerance $\tau$ | 0.19 to 0.29 |
+| Required tolerance $\tau$, stages treated as independent | 0.19 to 0.29 |
+| Correlation of the residuals of stages 1 and 2 | 0.910 |
+| Required tolerance $\tau$, observed dispersion of the final residual | 0.11 to 0.14 |
 | Resolution of the twenty-row list | 0.031 |
+| Deadline shift of the normalized certainty equivalent, low and high probability | +0.061 and −0.066 |
 
 ---
 

@@ -54,6 +54,8 @@ ORDER = [
     ("29_figures_1_and_4.py", 0, "Figures 1 and 4"),
     ("30_figure_2.py", 0, "Figure 2"),
     ("31_figure_s8_overrun.py", 0, "Online Appendix timeout-overrun figure"),
+    ("32_dependence_and_deadline.py", 0,
+     "Section 4.2 observed dependence, Section 4.4 deadline effect"),
 ]
 
 ap = argparse.ArgumentParser()

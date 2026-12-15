@@ -1,0 +1,21 @@
+section,quantity,value
+4.2,"corr(eta1, eta2)",0.9098529040244958
+4.2,sd(eta2 - eta1),0.12190717413501498
+4.2,"sd(eta4) observed, N=2",0.491007409421668
+4.2,"sd(eta4) under independence, N=2",0.7730407284298623
+4.2,"sd(eta4) observed, N=3",0.3905842707271938
+4.2,"sd(eta4) under independence, N=3",0.9948771798734269
+4.2,"tau, IQR-based sd, normal",0.11994473305171975
+4.2,"tau / grid, IQR-based sd, normal",3.86918493715225
+4.2,"tau, sd, normal",0.14196133257330956
+4.2,"tau / grid, sd, normal",4.579397824945469
+4.2,"tau, lower 25.6% point of |eta4|",0.10660583353497186
+4.2,"tau / grid, empirical",3.438897855966834
+4.2,middle responses among the 96 smallest |eta4|,24.0
+4.4,lists used,675.0
+4.4,"deadline shift, low probability",0.060590486350746
+4.4,"se, low probability",0.015611486785307207
+4.4,"deadline shift, high probability",-0.06600149060961345
+4.4,"se, high probability",0.02386973334294715
+4.4,difference,0.12659197696035945
+4.4,"se, difference",0.02796774980511189

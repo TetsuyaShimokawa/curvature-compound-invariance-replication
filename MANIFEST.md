@@ -78,20 +78,21 @@ The digest given for `experiment/app/` is the SHA-256 of the sorted list of `pat
 | `code/29_figures_1_and_4.py` | 21 KB | `be6d02075437` |
 | `code/30_figure_2.py` | 6 KB | `865082abe319` |
 | `code/31_figure_s8_overrun.py` | 3 KB | `65e1220b99da` |
+| `code/32_dependence_and_deadline.py` | 8 KB | `458c156fb36f` |
 
 ## Top level
 
 | File | Size | SHA-256 (first 12) |
 |---|---:|---|
 | `DATA_DICTIONARY.md` | 6 KB | `efc33c5a57ad` |
-| `README.md` | 13 KB | `6fa026f890cf` |
-| `CHANGES.md` | 5 KB | `7f5747ef6662` |
+| `README.md` | 13 KB | `f036a0207701` |
+| `CHANGES.md` | 7 KB | `2e3d0c76b8eb` |
 | `LICENSE` | 1 KB | `491291ff5deb` |
 | `LICENSE-DATA.md` | 1 KB | `6e5016ea250a` |
-| `CITATION.cff` | 1 KB | `845a314fe5c8` |
+| `CITATION.cff` | 1 KB | `6d871edd2052` |
 | `requirements.txt` | 0 KB | `265bfeff34ec` |
-| `run_all.py` | 4 KB | `76a2e0fa2cbd` |
+| `run_all.py` | 4 KB | `235a47bcca36` |
 
 ---
 
-107 files, 10.7 MB in total, excluding `output/`.
+113 files, 10.7 MB in total, excluding `output/`.

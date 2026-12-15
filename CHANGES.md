@@ -1,11 +1,42 @@
-# Changes to the replication package for this version
+# Changes to the replication package
+
+## Version 1.1 (15 December 2026)
+
+One script was added. The data, the experimental application and the existing
+analysis scripts are unchanged.
+
+| Script | Produces | Run time |
+|---|---|---|
+| `code/32_dependence_and_deadline.py` | Section 4.2: the correlation of the residuals of stages 1 and 2, the dispersion of the final residual by compounding integer against the prediction under independence, and the tolerance that reproduces the observed rate of the middle response when the observed dispersion is used. Section 4.4: the deadline effect on the normalized certainty equivalent, without a model | seconds |
+
+It is registered in `run_all.py` and writes `output/dependence_and_deadline.csv`.
+
+| Reported quantity | Section | Check |
+|---|---|---|
+| correlation of the stage 1 and stage 2 residuals, 0.910 | 4.2 | 0.9099 |
+| standard deviation of the final residual, 0.49 for $N=2$ and 0.39 for $N=3$ | 4.2 | 0.491, 0.391 |
+| the same under independent stages, 0.77 and 1.00 | 4.2 | 0.773, 0.995 |
+| tolerance reproducing the rate .256: 0.12 (IQR-based), 0.14 (standard deviation), 0.11 (lower 25.6% point of $\lvert\eta_4\rvert$) | 4.2 | 0.120, 0.142, 0.107 |
+| the tolerance as a multiple of the grid resolution 0.031, 3.4 to 4.6 | 4.2 | 3.44, 3.87, 4.58 |
+| middle responses among the 96 trials with the smallest $\lvert\eta_4\rvert$, 24 | 4.2 | 24 |
+| deadline shift, low probability +0.061, high probability −0.066, difference 0.127, 675 lists | 4.4 | +0.0606, −0.0660, 0.1266, 675 |
+
+The regression of Section 4.4 uses the two-sided brackets of the no-load and
+deadline lists for lotteries with a probability other than one half, with
+participant and lottery fixed effects and standard errors clustered by
+participant.
+
+`03_calibration.py` and `26_table2_table3.py` continue to report the benchmark in
+which the three stages are treated as independent (tolerance 0.19 to 0.29).
+
+## Version 1.0 (14 December 2026)
 
 The data, the experimental application and the existing analysis scripts are
 unchanged. Three scripts were added so that every quantity in the revised main
 text is produced by a script in this package, and the bootstrap recomputation
 was added to `output/`.
 
-## New scripts
+### New scripts
 
 | Script | Produces | Run time |
 |---|---|---|
@@ -20,7 +51,7 @@ assembled tables, did not compute the dispersion of the residuals excluding the
 stage with the constrained input, and contained no generalized estimating
 equation at all.
 
-## Figure scripts
+### Figure scripts
 
 Every figure in the main text and the Online Appendix is now produced by a script in
 this package. Previously Figures 1, 2 and 4 and the Online Appendix figure of timeout
@@ -41,7 +72,7 @@ overrun figure was not preserved, so `30` and `31` were written from the data; t
 numbers they print agree with the text and the captions, and the figures match the
 published ones in content and layout.
 
-## Provenance of the Section 4.3 figures
+### Provenance of the Section 4.3 figures
 
 Section 4.3 reports two estimators. `28_ci_ev_residual_gee.py` is a port of
 
@@ -76,7 +107,7 @@ model. And the text describes .679 as the intercept transformed to a
 probability; it is a marginal prediction averaged over the remaining covariates,
 as the Online Appendix states. The GEE intercept is 0.435.
 
-## Bootstrap recomputation at 2,000 replications
+### Bootstrap recomputation at 2,000 replications
 
 `output/bootstrap_2000/` holds the logs and summary files from re-running
 
